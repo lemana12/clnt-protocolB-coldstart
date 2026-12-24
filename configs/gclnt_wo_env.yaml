@@ -1,0 +1,5 @@
+_base_: gclnt.yaml
+gclnt:
+  use_env: false
+  use_curriculum: false
+  use_env_weights: false

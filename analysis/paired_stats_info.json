@@ -1,0 +1,11 @@
+{
+  "NS_edges": 12511,
+  "NS_items": 4466,
+  "warm_items_deg1to5": 4643,
+  "cold_items": 4954,
+  "P2_edges": 26626,
+  "boot": 10000,
+  "perm": 10000,
+  "rng_seed": 2026,
+  "n_tests_holm": 204
+}

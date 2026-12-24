@@ -1,0 +1,32 @@
+{
+  "K": 5,
+  "min_deg": 10,
+  "cold_user_frac": 0.2,
+  "cold_item_frac": 0.2,
+  "n_eligible_users": 22474,
+  "n_eligible_items": 24772,
+  "n_cold_users": 4495,
+  "n_cold_items": 4954,
+  "n_train_full": 719159,
+  "n_train_sparse": 529405,
+  "edges_removed": 189754,
+  "leakage_sparse": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "ok": true
+  },
+  "sparse_subset_of_full_train": true,
+  "val_partitions": {
+    "P1_ee": 70681,
+    "P2_ne": 13252,
+    "P3_en": 15847,
+    "P4_nn": 2957
+  },
+  "test_partitions": {
+    "P1_ee": 141222,
+    "P2_ne": 26626,
+    "P3_en": 31645,
+    "P4_nn": 5981
+  }
+}

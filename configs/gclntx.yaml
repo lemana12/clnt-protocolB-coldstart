@@ -1,0 +1,20 @@
+# GCLNT-X Stage A base (extends GCLNT++)
+_base_: gclntpp.yaml
+method: gclntx
+gclntx:
+  # T1
+  anneal_cold_noise: false
+  anneal_start_boost: 2.0
+  anneal_end_boost: 1.0
+  anneal_until_ratio: 0.5
+  # T2 / T3
+  use_ii: false
+  ii_beta: 0.3
+  pop_prior: 0.0
+  ii:
+    max_neighbors: 20
+    min_count: 2
+  # T4 (prepared; keep off until semantic features exist)
+  use_semantic: false
+  semantic_dim: 64
+  semantic_path: null

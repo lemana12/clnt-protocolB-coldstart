@@ -1,0 +1,15 @@
+.venv/
+envs/
+data/raw/
+data/processed/
+results/logs/
+results/checkpoints/
+analysis/per_user/
+analysis/fig_pareto.png
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+*.tmp
+.DS_Store

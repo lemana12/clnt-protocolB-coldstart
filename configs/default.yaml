@@ -1,0 +1,43 @@
+# Shared defaults for all methods (override per-method / CLI)
+
+seed: 42
+device: cuda
+amp: false  # sparse.mm has no Half kernel on torch 1.13+cu116
+tf32: true
+
+model:
+  embedding_dim: 64
+  n_layers: 3
+  keep_prob: 1.0  # LightGCN dropout on edges; SGL uses separate drop ratio
+
+train:
+  epochs: 1000
+  batch_size: 2048
+  lr: 0.001
+  weight_decay: 1.0e-4
+  early_stop_patience: 40
+  early_stop_min_delta: 1.0e-4
+  eval_every: 5
+  checkpoint_every: 5
+  micro_batches_per_update: 32
+  num_workers: 0  # Windows-safe default
+
+eval:
+  topks: [10, 20, 50]
+  user_chunk_size: 512  # all-rank in chunks for 8GB VRAM
+  primary_metric: ndcg@20
+
+logging:
+  tensorboard: true
+  csv: true
+  log_dir: results/logs
+  checkpoint_dir: results/checkpoints
+
+data:
+  root: data/processed
+  split_seed: 2020
+  # Primary: simulated cold (B). Secondary: A_longtail. Appendix: C_leq5.
+  protocol: B
+  K: 5
+  # When evaluating on test, also mask val items (recommended).
+  mask_val_on_test: true

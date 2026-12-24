@@ -1,0 +1,14 @@
+# T4: best Stage-A overall (T2+T3 b10) + offline semantic fusion
+_base_: gclntx_t2t3.yaml
+method: gclntx
+gclntpp:
+  cold_noise_boost: 1.0
+gclnt:
+  lambda_cl: 0.1
+gclntx:
+  anneal_cold_noise: false
+  use_ii: true
+  ii_beta: 0.3
+  use_semantic: true
+  semantic_dim: 64
+  semantic_path: data/processed/gowalla/item_semantic.npy

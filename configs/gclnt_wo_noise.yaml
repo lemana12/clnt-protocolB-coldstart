@@ -1,0 +1,3 @@
+_base_: gclnt.yaml
+gclnt:
+  use_noise: false

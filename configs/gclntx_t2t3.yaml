@@ -1,0 +1,10 @@
+# GCLNT-X with T2 II-graph + T3 fusion (enable after T1 winner)
+_base_: gclntx.yaml
+method: gclntx
+gclntx:
+  use_ii: true
+  ii_beta: 0.3
+  pop_prior: 0.0
+  ii:
+    max_neighbors: 20
+    min_count: 2

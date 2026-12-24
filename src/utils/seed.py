@@ -1,0 +1,20 @@
+"""Reproducibility helpers."""
+
+from __future__ import annotations
+
+import os
+import random
+
+
+def set_seed(seed: int) -> None:
+    """Seed Python, NumPy, and PyTorch (CPU + CUDA)."""
+    import numpy as np
+    import torch
+
+    random.seed(seed)
+    np.random.seed(seed)
+    os.environ["PYTHONHASHSEED"] = str(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False

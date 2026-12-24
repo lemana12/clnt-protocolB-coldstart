@@ -1,0 +1,7 @@
+_base_: gclnt.yaml
+method: gclntpp
+gclntpp:
+  cold_noise_boost: 2.0
+  degree_noise: true
+  debias_cl: true
+  simgcl_view: true
