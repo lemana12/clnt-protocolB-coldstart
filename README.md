@@ -3,6 +3,11 @@
 Code, split metadata and analysis scripts for the manuscript
 *Simulated Cold-Start Evaluation for Graph Contrastive Recommenders*.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603770.svg)](https://doi.org/10.5281/zenodo.25603770)
+
+Version 1.0.0 is archived in Zenodo at <https://doi.org/10.5281/zenodo.25603770>.
+To cite every version, use <https://doi.org/10.5281/zenodo.25603769>.
+
 The paper specifies **Protocol B with K=5**, a simulated cold-start protocol for public k-core
 dumps. It uses the protocol in a LightGCN-family case study on Gowalla (three seeds), with transfer
 checks on Amazon-Book and Yelp2018.
